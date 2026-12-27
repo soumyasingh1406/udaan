@@ -1,0 +1,9 @@
+{
+  "name": "udaan",
+  "version": "1.0.0",
+  "license": "MIT",
+  "scripts": {
+    "start": "npx --yes serve@14.2.4 .",
+    "test": "python3 tests/smoke_test.py"
+  }
+}
